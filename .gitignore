@@ -31,3 +31,6 @@ Thumbs.db
 outputs/figures/heatmap_*
 outputs/figures/index_base_100_top_losses.png
 outputs/figures/top_ratio_degradations_2013_2024.png
+
+# Intermediate / validation files
+data/clean/temporal_coverage_check.csv
