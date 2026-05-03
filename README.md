@@ -27,8 +27,7 @@ A territorial data analysis of maternity unit closures and their impact on healt
 \## Dashboard preview
 
 
-
-!\[Dashboard preview](outputs/figures/dashboard\_preview.png)
+![Dashboard preview](outputs/figures/dashboard_preview.png)
 
 
 
