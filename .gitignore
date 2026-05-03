@@ -1,4 +1,3 @@
-# Raw data - not included due to size and licensing constraints
 # Raw data (DO NOT UPLOAD)
 data/raw/
 
@@ -12,11 +11,7 @@ data/raw/
 *.sbn
 *.sbx
 *.geojson
-*.ods
-*.xlsx
 
-# Jupyter checkpoints
-.ipynb_checkpoints/
 # Excel / raw data
 *.xlsx
 *.ods
@@ -25,7 +20,6 @@ data/raw/
 __pycache__/
 *.pyc
 
-# System files
 # Jupyter
 .ipynb_checkpoints/
 
@@ -33,7 +27,6 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-# Optional / intermediate outputs
 # Optional figures (not needed)
 outputs/figures/heatmap_*
 outputs/figures/index_base_100_top_losses.png
