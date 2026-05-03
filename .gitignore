@@ -1,4 +1,5 @@
 # Raw data - not included due to size and licensing constraints
+# Raw data (DO NOT UPLOAD)
 data/raw/
 
 # Large geospatial files
@@ -16,16 +17,24 @@ data/raw/
 
 # Jupyter checkpoints
 .ipynb_checkpoints/
+# Excel / raw data
+*.xlsx
+*.ods
 
 # Python cache
 __pycache__/
 *.pyc
 
 # System files
+# Jupyter
+.ipynb_checkpoints/
+
+# System
 .DS_Store
 Thumbs.db
 
 # Optional / intermediate outputs
+# Optional figures (not needed)
 outputs/figures/heatmap_*
 outputs/figures/index_base_100_top_losses.png
 outputs/figures/top_ratio_degradations_2013_2024.png
