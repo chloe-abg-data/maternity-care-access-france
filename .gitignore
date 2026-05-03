@@ -1,0 +1,31 @@
+# Raw data - not included due to size and licensing constraints
+data/raw/
+
+# Large geospatial files
+*.gpkg
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.sbn
+*.sbx
+*.geojson
+*.ods
+*.xlsx
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Optional / intermediate outputs
+outputs/figures/heatmap_*
+outputs/figures/index_base_100_top_losses.png
+outputs/figures/top_ratio_degradations_2013_2024.png
